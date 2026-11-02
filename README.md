@@ -13,5 +13,6 @@ bunx skills add lawsonoates/skills
 | `coding-standards` | TypeScript coding standards and design taste. Use when working on TypeScript code, domain models, modules, errors, async workflows, and tests. |
 | `docket` | Organize and retrieve local files for Linear issues using Docket. |
 | `launch` | Launch one herdr agent tab per Linear issue to implement it and open a PR, with Claude in a local worktree or Amp on an orb. Also closes tabs whose PRs merged. |
+| `launch-old` | Old herdr CLI version of `launch`. Launch one herdr agent tab per Linear issue to implement it and open a PR, with Claude in a local worktree or Amp on an orb. Also closes tabs whose PRs merged. |
 | `setup-monorepo` | Scaffold a new Bun monorepo with Turbo, tsgo, and Ultracite. Use when setting up or initializing a Bun workspace. |
 | `write-script` | Write high-quality Bun scripts — workflow pipelines (run once, exit) and service scripts (long-running processes). Use for root automation, dev tooling, deploy pipelines, process supervisors, and local servers. |
