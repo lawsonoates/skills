@@ -59,7 +59,8 @@ Orbs run in a remote clone at `/home/user/workspace/repo` and cannot see local f
 `hc wait <agent>` until it is ready, then `hc send <agent> "<text>"`. The text contains:
 - Implement <ticket> "<title>": <url>. Read the issue first. Branch and location as above.
 - The user's extra instructions, verbatim.
-- Commit, push and open a PR that links the issue and fills `.github/pull_request_template.md` with human confirmation unchecked. Conventional Commits with `[TICKET]` prefix. Do NOT merge, do NOT enable auto-merge.
+- Commit, push and open a PR that links the issue and fills `.github/pull_request_template.md` with human confirmation unchecked. Conventional Commits with `[TICKET]` prefix. Open it ready for review, not as a draft. Do NOT merge, do NOT enable auto-merge.
+- If the change touches UI, add before and after screenshots of the affected screens to the PR description.
 - Author: only `Lawson Oates <lawsonoates@gmail.com>` for author and committer, gh as lawsonoates, no co-author trailers. Stop and ask if any other identity would be used.
 - pnpm may rewrite `pnpm-lock.yaml`. Restore it and never commit unrelated lockfile churn.
 - Name sibling issues launched in the same batch and say to stay in scope.
